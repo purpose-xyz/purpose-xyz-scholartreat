@@ -1,4 +1,4 @@
-# ScholarTreat — 3-Minute Pitch Script (Simple English)
+# purpose-xyz-scholartreat — 3-Minute Pitch Script (Simple English)
 
 > Speak slowly and clearly. Each slide ≈ 30–40 seconds. Total ≈ 3 minutes.
 > Words in **bold** are the key points — say them with energy.
@@ -8,7 +8,7 @@
 ## Slide 1 — Cover (≈ 20 sec)
 
 "Hello everyone. We are Team 7.
-Our project is **ScholarTreat** — AI-powered micro-scholarships on Stellar.
+Our project is **purpose-xyz-scholartreat** — AI-powered micro-scholarships on Stellar.
 In short: a sponsor types one sentence, and a student gets real money in seconds."
 
 ---
@@ -30,7 +30,7 @@ One command. Real on-chain money. Verified students. AI picks the winner."
 **More than 200 million students** around the world need small amounts of money — ten to two hundred dollars — for tools, courses, or just to keep going.
 Normal scholarships take months of paperwork and only pay out thousands.
 And companies *want* to help, but they have no simple, trusted way to do it.
-For example: a student in Istanbul needs just **15 dollars** for an online course. No card, no bank — only a .edu email. ScholarTreat solves this in **3 minutes, on-chain.**"
+For example: a student in Istanbul needs just **15 dollars** for an online course. No card, no bank — only a .edu email. purpose-xyz-scholartreat solves this in **3 minutes, on-chain.**"
 
 ---
 
@@ -49,7 +49,7 @@ Four: our server sets the trustlines and sends **real USDC on Stellar** — and 
 
 "Finally, who we are.
 We are builders who believe **money should never block education.**
-We shipped ScholarTreat end-to-end in **36 hours** here at Build on Stellar, Istanbul.
+We shipped purpose-xyz-scholartreat end-to-end in **36 hours** here at Build on Stellar, Istanbul.
 We know the tech — full-stack, AI, and blockchain — and we know the problem, because we have been students who needed that small help.
 Thank you. We are happy to show you a **live demo.**"
 
